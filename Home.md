@@ -68,30 +68,30 @@
 ***
 
 ## Procesos
-* [fork-test](https://github.com/capedrazab/os-20191/blob/master/fork_test.c)
+* [fork-test](https://github.com/capedrazab/os-20192/blob/master/fork_test.c)
 
 
 ### Comunicación entre procesos
 
-* Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20191/blob/master/pipes_parented.c)
+* Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20192/blob/master/pipes_parented.c)
 
-* Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem.c)
+* Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem.c)
 
-* Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_reader.c)
+* Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_reader.c)
 
-* Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20191/blob/master/sharedMem_nonParented_writer.c)
+* Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_writer.c)
 
 ### Planificación de procesos
 
-* Scheduling [pdf](https://github.com/capedrazab/os-20191/blob/master/scheduling.pdf)
+* Scheduling [pdf](https://github.com/capedrazab/os-20192/blob/master/scheduling.pdf)
 
 ### Sincronización de procesos
-* Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20191/blob/master/taller-concurrencia.pdf)
-* Taller de mutex [pdf](https://github.com/capedrazab/os-20191/blob/master/guia_mutex.pdf)
-* Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20191/blob/master/guia_mutex_cond.pdf)
+* Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/taller-concurrencia.pdf)
+* Taller de mutex [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex.pdf)
+* Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex_cond.pdf)
 
 
 ## Memoria
-* Memoria [pdf](https://github.com/capedrazab/os-20191/blob/master/tema3_memoria.pdf)
+* Memoria [pdf](https://github.com/capedrazab/os-20192/blob/master/tema3_memoria.pdf)
 
 
