@@ -47,13 +47,13 @@
  * Linux Device Drivers [LDD](https://lwn.net/Kernel/LDD3/)
  
 ## Evaluación
-* Examen teórico: 35% 
+* Examen teórico: 35%
 * Segundo examen teórico 35
 * Prácticas 30%
 
 ## Prácticas
-* Práctica 1 [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)  Fecha de entrega: 6 de mayo 2019
-* Práctica 2 [pdf](https://github.com/capedrazab/os-20192/blob/master/practica2.pdf)  Fecha de entrega: 27 de mayo 2019
+
+
 
 ## Material adcicional
 
