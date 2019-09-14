@@ -19,6 +19,13 @@
 *  Procesos. Descripción y control
 *  Hilos
 *  Comunicación de procesos
+
+  * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20192/blob/master/pipes_parented.c)
+  * Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem.c)
+  * Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_reader.c)
+  * Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_writer.c)
+
+
 *  Sincronización entre procesos. Transacciones atómicas
 *  Scheduling
 
@@ -73,13 +80,6 @@
 
 ### Comunicación entre procesos
 
-* Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20192/blob/master/pipes_parented.c)
-
-* Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem.c)
-
-* Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_reader.c)
-
-* Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_writer.c)
 
 ### Planificación de procesos
 
