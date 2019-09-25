@@ -69,6 +69,9 @@
 
 ## Prácticas
 
+* Práctica 1 
+    * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)
+    * [nombres de mascotas](https://github.com/capedrazab/os-20192/blob/master/nombresMascotas.txt)
 
 
 ## Material adcicional
