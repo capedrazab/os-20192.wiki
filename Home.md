@@ -17,22 +17,29 @@
  
 ### Procesos
 *  Procesos. Descripción y control
-*  Hilos
+    * [fork-test](https://github.com/capedrazab/os-20192/blob/master/fork_test.c)
+
 *  Comunicación de procesos
     * Tuberías - procesos emparentados [src](https://github.com/capedrazab/os-20192/blob/master/pipes_parented.c)
     * Memoria Compartida Emparentados [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem.c)
     * Memoria Compartida no Emparentados RD [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_reader.c)
     * Memoria Compartida no emparentados WR [src](https://github.com/capedrazab/os-20192/blob/master/sharedMem_nonParented_writer.c)
 
+*  Hilos
 
 *  Sincronización entre procesos. Transacciones atómicas
-*  Scheduling
+    * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/taller-concurrencia.pdf)
+    * Taller de mutex [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex.pdf)
+    * Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex_cond.pdf)
 
+*  Scheduling
+    * Scheduling [pdf](https://github.com/capedrazab/os-20192/blob/master/scheduling.pdf)
 
 ### Memoria
 *  Asignación dinámica de memoria
 *  Memoria principal
 *  Memoria virtual. Memoria de usuario. Memoria de kernel
+    * Memoria [pdf](https://github.com/capedrazab/os-20192/blob/master/tema3_memoria.pdf)
 
 
 ### Almacenamiento masivo
@@ -74,7 +81,6 @@
 ***
 
 ## Procesos
-* [fork-test](https://github.com/capedrazab/os-20192/blob/master/fork_test.c)
 
 
 ### Comunicación entre procesos
@@ -82,15 +88,11 @@
 
 ### Planificación de procesos
 
-* Scheduling [pdf](https://github.com/capedrazab/os-20192/blob/master/scheduling.pdf)
 
 ### Sincronización de procesos
-* Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/taller-concurrencia.pdf)
-* Taller de mutex [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex.pdf)
-* Taller de mutex condicional - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/guia_mutex_cond.pdf)
+
 
 
 ## Memoria
-* Memoria [pdf](https://github.com/capedrazab/os-20192/blob/master/tema3_memoria.pdf)
 
 
