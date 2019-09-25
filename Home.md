@@ -78,27 +78,9 @@
 
 * Notebook de Juan Pulido, et al. [gitHub](https://github.com/jjpulidos/Operating-Systems-UNAL-20191)
 
-***
-## Introducción
-
-[Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)
-
-
-***
-
-## Procesos
-
-
-### Comunicación entre procesos
-
-
-### Planificación de procesos
-
-
-### Sincronización de procesos
+* [Curso de comandos en Linux](https://www.codecademy.com/learn/learn-the-command-line)
 
 
 
-## Memoria
 
 
