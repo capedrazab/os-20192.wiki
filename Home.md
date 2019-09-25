@@ -69,7 +69,7 @@
 
 ## Prácticas
 
-* Práctica 1 
+* Práctica 1 - Entrega: 9 de octubre 2019
     * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)
     * [nombres de mascotas](https://github.com/capedrazab/os-20192/blob/master/nombresMascotas.txt)
 
