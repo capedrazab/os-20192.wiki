@@ -29,6 +29,7 @@
     * Paso de mensajes
 
 *  Hilos
+  * Presentación - [pdf](https://github.com/capedrazab/os-20192/blob/master/hilos.pdf)
 
 *  Sincronización entre procesos. Transacciones atómicas
     * Taller de concurrencia - semáforos [pdf](https://github.com/capedrazab/os-20192/blob/master/taller-concurrencia.pdf)
