@@ -73,6 +73,9 @@
     * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)
     * [nombres de mascotas](https://github.com/capedrazab/os-20192/blob/master/nombresMascotas.txt)
 
+* Práctica 2 - Entrega: 20 de noviembre 2019
+    * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica2.pdf)
+
 
 ## Material adcicional
 
