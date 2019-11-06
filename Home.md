@@ -69,12 +69,10 @@
 
 ## Prácticas
 
-* Práctica 1 - Entrega: 9 de octubre 2019
-    * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)
+* Práctica 1 - Entrega: 9 de octubre 2019  [pdf](https://github.com/capedrazab/os-20192/blob/master/practica1.pdf)
     * [nombres de mascotas](https://github.com/capedrazab/os-20192/blob/master/nombresMascotas.txt)
 
-* Práctica 2 - Entrega: 20 de noviembre 2019
-    * [pdf](https://github.com/capedrazab/os-20192/blob/master/practica2.pdf)
+* Práctica 2 - Entrega: 20 de noviembre 2019  [pdf](https://github.com/capedrazab/os-20192/blob/master/practica2.pdf)
 
 
 ## Material adcicional
